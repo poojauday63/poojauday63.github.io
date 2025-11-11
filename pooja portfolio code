@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pooja Udaywal — Web Developer</title>
+  <meta name="description" content="Portfolio of Pooja Udaywal — Web Developer. Projects: E-Library Management System, Timetable Generator, Autonomous Fire Suppression Robot." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#6ee7b7;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#071025 0%, #071529 100%);color:#e6eef6}
+    a{color:var(--accent);text-decoration:none}
+    .container{max-width:1000px;margin:0 auto;padding:32px}
+
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#2563eb,#4f46e5);display:flex;align-items:center;justify-content:center;font-weight:700;color:white}
+    nav{display:flex;gap:14px}
+    .btn{padding:8px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:28px;border-radius:16px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 6px 30px rgba(3,7,18,0.6)}
+    .hero-left h1{margin:0;font-size:28px}
+    .lead{color:var(--muted);margin-top:8px;line-height:1.5}
+    .cta{margin-top:12px;display:flex;gap:10px}
+    .primary{background:var(--accent);color:#052023;padding:10px 14px;border-radius:10px;font-weight:600}
+
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:22px}
+
+    .card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    h2{margin:0 0 10px 0}
+
+    /* Skills */
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .tag{background:var(--glass);padding:8px 10px;border-radius:8px;color:var(--muted);font-size:13px}
+
+    /* Projects */
+    .projects{display:flex;flex-direction:column;gap:12px}
+    .project{display:flex;flex-direction:column;padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.0));border:1px solid rgba(255,255,255,0.03)}
+    .project h3{margin:0 0 6px 0}
+    .meta{color:var(--muted);font-size:13px}
+    .project-actions{margin-top:10px;display:flex;gap:8px}
+
+    /* Contact */
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    .small{color:var(--muted);font-size:13px}
+
+    footer{text-align:center;margin-top:28px;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media(min-width:900px){
+      .hero{grid-template-columns:1fr 360px}
+      .container{padding:40px}
+    }
+    @media(max-width:720px){
+      .grid{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PU</div>
+        <div>
+          <div style="font-weight:700">Pooja Udaywal</div>
+          <div style="font-size:13px;color:var(--muted)">Web Developer</div>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#about">About</a>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#contact">Contact</a>
+        <a class="btn" href="https://www.linkedin.com/in/pooja-udaywal-859b5b220?" target="_blank">LinkedIn</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Hi — I’m Pooja Udaywal.</h1>
+        <div class="lead">A tech-driven Software Developer focusing on web technologies, Python-based development, and API integration. Experienced in tools like VS Code, GitHub and SQLAlchemy. Passionate about clean code, automation, and continuous learning.</div>
+        <div class="cta">
+          <a class="primary" href="#projects">See Projects</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Quick facts</h2>
+        <div class="small">Role</div>
+        <div style="font-weight:600;margin-top:6px">Web Developer</div>
+        <div style="height:10px"></div>
+        <div class="small">Location</div>
+        <div style="font-weight:600;margin-top:6px">India</div>
+        <div style="height:14px"></div>
+        <div class="small">Contact</div>
+        <div style="font-weight:600;margin-top:6px">poojaudaywal45@gmail.com</div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <main>
+        <section id="about" class="card" style="margin-top:18px">
+          <h2>About</h2>
+          <p class="small">I build reliable and maintainable web applications using Python and modern frontend technologies. I enjoy turning ideas into working software, automating repetitive tasks, and learning new tools and patterns to deliver better results.</p>
+
+          <div style="height:14px"></div>
+          <h3>Core Skills</h3>
+          <div class="skills" style="margin-top:8px">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Python</span>
+            <span class="tag">Django</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">API Integration</span>
+            <span class="tag">Responsive Design</span>
+          </div>
+        </section>
+
+        <section id="projects" class="card" style="margin-top:18px">
+          <h2>Projects</h2>
+          <div class="projects">
+
+            <article class="project">
+              <h3>E-Library Management System</h3>
+              <div class="meta">GUI-based book management using Python, Tkinter and SQLAlchemy. Uses SQLite for local data storage and efficient queries.</div>
+              <div class="project-actions">
+                <a class="btn" href="#" onclick="alert('Open project details or GitHub link')">View</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <h3>Timetable Generator</h3>
+              <div class="meta">Automated scheduling system implemented with Python, Pandas and scikit-learn to optimize resource allocation and timetabling.</div>
+              <div class="project-actions">
+                <a class="btn" href="#" onclick="alert('Open project details or GitHub link')">View</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <h3>Autonomous Fire Suppression Robot</h3>
+              <div class="meta">Robot control program using Python for fire detection and suppression automation — ML-based decision logic and control integration.</div>
+              <div class="project-actions">
+                <a class="btn" href="#" onclick="alert('Open project details or GitHub link')">View</a>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+      </main>
+
+      <aside>
+        <div id="contact" class="card">
+          <h2>Contact</h2>
+          <div class="contact-list">
+            <div>
+              <div class="small">Email</div>
+              <div style="font-weight:600"> <a href="mailto:poojaudaywal45@gmail.com">poojaudaywal45@gmail.com</a></div>
+            </div>
+            <div>
+              <div class="small">LinkedIn</div>
+              <div style="font-weight:600"><a href="https://www.linkedin.com/in/pooja-udaywal-859b5b220?" target="_blank">pooja-udaywal</a></div>
+            </div>
+            <div>
+              <div class="small">Availability</div>
+              <div style="font-weight:600">Open for web development roles & freelance projects</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Resume</h3>
+          <p class="small">Add a downloadable resume (PDF) to this button by replacing the <code>#</code> href with your resume file path.</p>
+          <div style="margin-top:10px"><a class="btn" href="#">Download Resume</a></div>
+        </div>
+
+        <div class="card" style="margin-top:14px;text-align:center">
+          <div class="small">Built with ❤️ using HTML, CSS and a bit of JS</div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      © <span id="year"></span> Pooja Udaywal · Web Developer
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // small progressive enhancements could go here
+  </script>
+</body>
+</html>
